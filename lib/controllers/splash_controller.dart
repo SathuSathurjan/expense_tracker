@@ -1,0 +1,15 @@
+import 'package:expense_tracker/screens/home_screen.dart';
+import 'package:get/get.dart';
+
+class SplashController extends GetxController {
+  @override
+  void onReady() {
+    navigateToHome();
+    super.onReady();
+  }
+
+  Future navigateToHome() async {
+    await Future.delayed(const Duration(seconds: 3));
+    Get.to(() => HomeScreen());
+  }
+}
