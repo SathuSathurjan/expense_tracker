@@ -1,5 +1,5 @@
 import 'package:expense_tracker/screens/splash_screen.dart';
-import 'package:expense_tracker/theme/theme.dart';
+import 'package:expense_tracker/utils/theme/theme.dart';
 import 'package:flutter/material.dart';
 import 'package:get/route_manager.dart';
 
@@ -15,7 +15,8 @@ class MyApp extends StatelessWidget {
     return GetMaterialApp(
       title: 'Expense Tracker',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(colorScheme: ColorScheme.fromSeed(seedColor: darkblue)),
+      theme: AppThemes.lightTheme,
+      darkTheme: AppThemes.darkTheme,
       home: const SplashScreen(),
     );
   }
