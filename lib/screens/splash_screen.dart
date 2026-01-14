@@ -1,5 +1,5 @@
 import 'package:expense_tracker/controllers/splash_controller.dart';
-import 'package:expense_tracker/theme/theme.dart';
+import 'package:expense_tracker/utils/theme/theme.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -21,7 +21,7 @@ class SplashScreen extends StatelessWidget {
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Image.asset("images/logo.png", width: 150, height: 150),
+                  Image.asset("assets/logo.png", width: 150, height: 150),
                   const SizedBox(height: 100.0),
                   Text(
                     'MySpend',
