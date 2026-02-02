@@ -10,6 +10,7 @@ class AppThemes {
 }
 
 const darkblue = Color(0xFF0A0E21);
+const blue = Color(0XFF0066ff);
 const lightgray = Color(0xFF808080);
 
 TextStyle regular = GoogleFonts.poppins(fontWeight: FontWeight.w400);
