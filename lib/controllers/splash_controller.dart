@@ -1,4 +1,4 @@
-import 'package:expense_tracker/screens/home_screen.dart';
+import 'package:expense_tracker/screens/main_screen.dart';
 import 'package:get/get.dart';
 
 class SplashController extends GetxController {
@@ -10,6 +10,6 @@ class SplashController extends GetxController {
 
   Future navigateToHome() async {
     await Future.delayed(const Duration(seconds: 3));
-    Get.to(() => HomeScreen());
+    Get.to(() => MainScreen());
   }
 }
