@@ -15,14 +15,6 @@ class _HomeScreenState extends State<HomeScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: Text('Home Screen')),
-      body: Center(
-        child: Text(
-          'This is the Home Screen',
-          style: Theme.of(context).textTheme.headlineMedium,
-        ),
-      ),
-    );
+    return Scaffold(appBar: AppBar(title: Text('Home Screen')));
   }
 }
